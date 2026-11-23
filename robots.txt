@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://emilsvetlichnyy.app/sitemap.xml
 Sitemap: https://emilsvetlichnyy.app/exif-plus/sitemap.xml
 Sitemap: https://emilsvetlichnyy.app/swipeo-guides/sitemap.xml
+Sitemap: https://emilsvetlichnyy.app/zipvid-guides/sitemap.xml
